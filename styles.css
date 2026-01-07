@@ -1,0 +1,111 @@
+body{
+	background-color:FDF1B8
+}
+body{
+	margin:50px
+}
+body{
+	padding:20px
+}
+h1{
+	color:#349Bdb;
+}
+#hea{
+	background-color:#F5F5DC
+
+}
+#hea{
+      border-radius:20px
+}
+#hea{
+	padding:10px
+}
+#hea{
+	margin:2px
+}
+h1{
+	font-weight:bold;/*epaisser du text*/
+}
+p{
+	font-size:20px;/* grosseur du text*/
+	
+}
+h1{
+	text-align:center;/* aligner le text au centre,a gauche,a droite*/
+}
+h1{
+	font-family:arial /* changer la police de text*/
+}
+h2{
+	color:black
+}
+h3{
+	color:pink
+}
+div{
+	color:black
+}
+img{
+	border-radius:20px
+}
+table{
+	border-color:blue
+}
+
+div{
+	border:100px
+}
+
+#blue{
+	color:#349Bdb;
+}
+#blue{
+	text-align:center
+}
+#yellow{
+	color:#349Bdb;
+}
+#bl{
+	color:#349Bdb;
+}
+#green{
+	color:#000000
+}
+#tab{
+	color:red
+}
+table{
+	height:150px 
+}
+table{
+	width:300px
+}
+#tab1{
+	color:red
+}
+#tab2{
+	color:red
+}
+#tab3{
+	color:red
+}
+#tab1{
+	text-align:center
+}
+#tab2{
+	text-align:center
+}
+#tab3{
+	text-align:center
+}
+th{
+	background-color:#3498db;
+}
+#foot{
+	background-color:#BBD2E1;
+    border-radius:10px	
+}
+#foot{
+	
+    padding:20px	
+}
